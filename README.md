@@ -1,3 +1,7 @@
+Authors: Francisco Picazo, Dalila Zovko
+Date: October 10, 2025
+
+
 # DNA_Sequencing
 
 Utility script for scanning CLUSTAL Omega multiple-sequence alignment files and
